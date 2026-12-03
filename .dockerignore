@@ -1,0 +1,14 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.git/
+.env
+datasets/
+ml/datasets/
+ml/models/*.pt
+ml/models/*.onnx
+ml/last_scan.jpg
+tests/
+docs/
