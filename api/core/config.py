@@ -9,10 +9,10 @@ class Settings(BaseSettings):
     HOST: str = "0.0.0.0"
     ENVIRONMENT: str = "development"
 
-    MODELO_YOLO_PATH: str = "ml/models/yolov8n_plagas.pt"
+    MODELO_YOLO_PATH: str = "ml/models/yolov8n_plagas.onnx"
     MODELO_MOBILENET_PATH: str = "ml/models/mobilenet_v3_enfermedades.onnx"
     URL_MODELO_HUGGINGFACE: str = (
-        "https://huggingface.co/DreX09/yolov8n-agrovision-plagas/resolve/main/yolov8n_plagas.pt"
+        "https://huggingface.co/DreX09/yolov8n-agrovision-plagas/resolve/main/yolov8n_plagas.onnx"
     )
     UMBRAL_CONFIANZA: float = 0.35
     UMBRAL_IOU: float = 0.50

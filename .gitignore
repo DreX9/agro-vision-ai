@@ -48,6 +48,7 @@ ml/datasets/
 *.weights
 ml/models/*.pt
 ml/models/*.onnx
+!ml/models/yolov8n_plagas.onnx
 
 # Ultralytics y salidas de entrenamiento
 runs/
